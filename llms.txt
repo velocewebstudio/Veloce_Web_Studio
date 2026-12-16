@@ -1,0 +1,34 @@
+# Veloce Web Studio
+
+> Veloce Web Studio is a two-founder web studio based in Pune, Maharashtra, India. It builds custom, mobile-first websites and digital experiences for businesses.
+
+## Studio
+- Website: https://velocewebstudio.vercel.app/
+- Location: Pune, Maharashtra, India
+- Email: velocewebstudio@gmail.com
+- Phone: +91 92265 44047
+- Founders: Dharmveer Kamble (sales, marketing and client coordination) and Mayuresh Kamble (web development).
+
+## Services
+- Business and portfolio websites
+- E-commerce, ordering and booking journeys
+- Landing pages
+- Custom 2D/3D visuals and motion design
+- Technical SEO foundations
+- Website redesign and optional paid maintenance
+
+## Pages
+- Home: https://velocewebstudio.vercel.app/
+- About: https://velocewebstudio.vercel.app/about.html
+- Services: https://velocewebstudio.vercel.app/services.html
+- Work: https://velocewebstudio.vercel.app/work.html
+- Contact: https://velocewebstudio.vercel.app/contact.html
+
+## Demonstration projects
+These are concept demonstrations, not paid-client case studies or measured results.
+- Lumière Salon: https://vlumieresalon.vercel.app/
+- Forma Interiors: https://vformainteriors.vercel.app/
+- SmileLab Dental: https://vsmilelabdental.vercel.app/
+
+## Contact
+Use the contact page or WhatsApp link to discuss a project. The contact form prepares an enquiry message in WhatsApp; it does not store submissions on this website.

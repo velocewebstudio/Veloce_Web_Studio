@@ -1,41 +1,41 @@
-VELOCE WEB STUDIO — PORTFOLIO WEBSITE
-=====================================
+VELOCE WEB STUDIO — REBUILT STATIC WEBSITE
+
+DEPLOYMENT
+- Static HTML/CSS/JS. No build command or framework required.
+- Vercel: Framework Preset Other; Build Command blank; Output Directory blank or default; Root Directory ./
+- Upload all files and folders, including assets/.
 
 FILES
-- index.html     Homepage (interactive WebGL torn-sky hero + services + live work previews + creative direction showcase + Blendy-inspired slider)
-- about.html     Two-founder story
-- services.html  Services, delivery process and FAQs
-- work.html      Live demo portfolio and project descriptions
-- contact.html   Project enquiry form prepared for Google Forms connection
-- styles.css     Shared responsive design system
-- app.js         Shared interactions, reveals, slider and WebGL shader
+- index.html, about.html, services.html, work.html, contact.html
+- styles.css, app.js, veloce-logo.svg, favicon.svg
+- assets/: original local SVG hero, workspace and project concept previews, social sharing image
+- robots.txt, sitemap.xml, llms.txt, vercel.json, 404.html
 
-HOW TO PREVIEW
-1. Extract the ZIP.
-2. Keep all files in the same folder.
-3. Open index.html in Chrome or Edge. For the WebGL canvas and cross-origin media, a local server is recommended (VS Code Live Server is an easy option).
-4. Use the navigation to open About, Services, Our Work and Contact.
+VERIFIED CHANGES IN THIS BUILD
+- Corrected the logo reference by placing the logo at /veloce-logo.svg, matching the repository's actual root-level logo location.
+- Removed the Blendy-inspired flavour slider and its autoplay JavaScript/CSS.
+- Removed homepage and work-page live iframes from initial rendering; retained the three verified demo destination URLs as direct links. Local concept-preview illustrations are labelled as illustrative, not screenshots.
+- Removed third-party image proxy URLs and external avatar dependencies from the pages.
+- Replaced oversized WebGL texture loading with a small local SVG hero illustration.
+- Added unique page titles, descriptions, canonical URLs, Open Graph tags, X/Twitter cards and JSON-LD Organization/WebSite/Breadcrumb markup.
+- Added robots.txt, sitemap.xml, llms.txt, favicon, 404 page and Vercel redirect for /index.html.
+- Added a usable WhatsApp enquiry flow. The form opens a pre-filled WhatsApp message; it does not store or send data to a server.
+- Added responsive navigation, keyboard escape close, visible focus styles and reduced-motion support.
+- Added lightweight local SVG assets and a generated social preview image.
 
-CREATIVE REFERENCES ADAPTED
-- Sky Tear: used as the homepage hero. A hand-written WebGL fragment shader composites the cloud image, old-master portrait and painted hand, with a noisy torn opening, fibre edge, cursor-following tear and subtle parallax/grain. It has a plain sky fallback if WebGL or texture loading fails.
-- Blendy slider: redesigned as a Veloce process showcase (Design / Build / Launch / Grow), retaining the oversized word, pastel colour states, floating elements, bottom controls, swipe support and panel-wipe transitions. The smoothie brand and its product imagery are not copied into the agency site.
-- Velia creative-direction reference (the supplied Pasted text (2).txt): adapted into the warm editorial creative-direction section, glassmorphism AI conversation/output panel, cinematic background treatment, staggered reveals and production-direction language. Fictional Velia product claims and its exact product copy are not presented as Veloce facts.
+STILL REQUIRES ACCOUNT / EXTERNAL ACTION
+- [Unknown] www.velocewebstudio.vercel.app TLS certificate setup. A certificate-name mismatch must be fixed in Vercel domain configuration; static files cannot repair a TLS handshake. Keep the root hostname as the canonical site.
+- [Placeholder] Google Analytics 4 measurement ID not supplied; analytics intentionally not installed.
+- [Placeholder] Real social profile URLs not supplied; no social links are invented.
+- [Placeholder] Custom-domain SPF/DMARC records not applicable until an owned mail domain is selected and DNS is controlled.
+- [Unknown] Backlink profile cannot be created by code; build real relevant citations/links over time.
+- SEO scores are third-party estimates. No 100% score or search-ranking position is guaranteed.
+- The contact form uses WhatsApp as the submission channel. A server-side form or Google Forms connection needs a real endpoint and field mapping.
 
-IMPORTANT BEFORE PUBLIC LAUNCH
-- Contact details currently use the details supplied earlier: velocewebstudio@gmail.com and +91 92265 44047. Confirm they are still correct.
-- The contact form is designed but NOT connected to Google Forms yet. In contact.html, add the correct Google Forms endpoint to data-endpoint and map each input's name to the relevant form entry ID. Until connected, it shows an explanatory message and does not send data.
-- Hosting and domain are not configured. Deploy the folder to your preferred static host; relative links are ready for the same-folder deployment.
-- Portfolio project iframes load the three supplied Vercel demo URLs. Some sites may block embedding or load slowly; the direct View Live Demo links remain available.
-- Remote images, fonts and videos require an internet connection. Some browsers block local-file WebGL texture loading; use a local development server for best results.
-- The 2 days–1 week delivery statement is qualified by scope and content readiness. No paid-client results, testimonials, conversion statistics or fabricated project counts are claimed.
-- Revision wording is limited to the agreed scope; major additions should be quoted separately.
-- The demo project imagery and third-party assets should be checked for rights and replaced with licensed client assets before commercial reuse.
+TESTING
+- Validate local HTML, JSON-LD, sitemap XML, robots rules, asset paths, JS syntax, file references and archive integrity before deploying.
+- After deploying, retest the live root domain and all five pages, robots.txt, sitemap.xml, canonical URLs, certificate and mobile performance.
 
-TECH / QUALITY NOTES
-- No framework or build step; plain HTML, CSS and vanilla JavaScript.
-- WebGL is optional; a static sky fallback is included.
-- Responsive layouts, keyboard-friendly links/buttons, labelled navigation controls, reduced-motion support and lazy-loaded project previews are included.
-- The Google Forms integration remains intentionally inactive until the user provides/creates the form endpoint.
-
-LOGO
-The navigation and footer use a clean, editable SVG recreation of the supplied Veloce Web Studio logo direction, adapted for the dark site header. Replace assets/veloce-logo.svg if you later receive the final vector logo file.
+LOCAL BUSINESS SCHEMA NOTE
+- Organization and Service structured data include the verified Pune service area and published contact methods. Google LocalBusiness rich-result markup was not fabricated because the source only provides a city-level base location, not a verified physical street address. Google's LocalBusiness rich result requires a physical PostalAddress; provide the real business address only if you operate from a customer-facing location and want this markup.
+- hreflang was not added: the site currently publishes one English-language version, with no alternate regional-language URLs to map.
