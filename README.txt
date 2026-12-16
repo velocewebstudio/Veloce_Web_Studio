@@ -36,3 +36,6 @@ TECH / QUALITY NOTES
 - WebGL is optional; a static sky fallback is included.
 - Responsive layouts, keyboard-friendly links/buttons, labelled navigation controls, reduced-motion support and lazy-loaded project previews are included.
 - The Google Forms integration remains intentionally inactive until the user provides/creates the form endpoint.
+
+LOGO
+The navigation and footer use a clean, editable SVG recreation of the supplied Veloce Web Studio logo direction, adapted for the dark site header. Replace assets/veloce-logo.svg if you later receive the final vector logo file.
