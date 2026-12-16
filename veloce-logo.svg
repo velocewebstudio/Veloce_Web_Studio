@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 112" role="img" aria-labelledby="title">
+<title id="title">Veloce Web Studio</title>
+<g fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="square" stroke-linejoin="miter">
+  <path d="M18 79 L55 13 L91 79 L66 79"/>
+  <path d="M55 13 L91 79 L111 79 L75 13"/>
+  <path d="M43 91 L76 34 L109 91 Z"/>
+</g>
+<g fill="#ffffff">
+  <text x="139" y="62" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="800" letter-spacing="-2.5">veloce web</text>
+  <text x="241" y="94" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" letter-spacing="4">STUDIO</text>
+</g>
+<path d="M139 82 H225 M337 82 H452" stroke="#ffffff" stroke-width="2" opacity=".7"/>
+</svg>
