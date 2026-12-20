@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://velocewebstudio.vercel.app/sitemap.xml
